@@ -1,7 +1,9 @@
-from flask_appbuilder import Model
 from sqlalchemy import Column, Integer, String
+from app.extensions import db
 
-class Ingrediente(Model):
+
+class Ingrediente(db.Model):
+    __tablename__ = "ingrediente"
     id = Column(Integer, primary_key=True)
     nombre = Column(String(100), nullable=False, unique=True)
     unidad_medida = Column(String(50), nullable=False)

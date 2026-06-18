@@ -13,7 +13,7 @@ SECRET_KEY = "1234recetasapptallerdeaplicaciones"
 
 # The SQLAlchemy connection string.
 # SQLALCHEMY_DATABASE_URI = "sqlite:///" + os.path.join(basedir, "app.db")
-SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://root@localhost/recetasapp'
+SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://root@localhost/receta-test'
 # SQLALCHEMY_DATABASE_URI = 'postgresql://root:password@localhost/myapp'
 
 # Flask-WTF flag for CSRF

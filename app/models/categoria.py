@@ -1,8 +1,10 @@
-from flask_appbuilder import Model
+# from flask_appbuilder import Model
 from sqlalchemy import Column, Integer, String
-from sqlalchemy.orm import relationship
+from app.extensions import db
 
-class Categoria(Model):
+
+class Categoria(db.Model):
+    __tablename__ = "categoria"
     id = Column(Integer, primary_key=True)
     nombre = Column(String(100), nullable=False, unique=True)
 

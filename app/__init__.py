@@ -10,7 +10,11 @@ def create_app() -> Flask:
     db.init_app(app)
     with app.app_context():
         appbuilder.init_app(app, db.session)
+        from app.models.categoria import Categoria
+        from app.models.ingrediente import Ingrediente
         db.create_all()
-        # Registering the views and APIs
-        ...
+
+        from app.views import CategoriaView, IngredienteView
+        appbuilder.add_view(CategoriaView, "Categorias", icon="fa-envelope", category="Recetas")
+        appbuilder.add_view(IngredienteView, "Ingredientes", icon="fa-envelope", category="Recetas")
     return app
